@@ -863,7 +863,7 @@
         "activation":  false,
         "layers":  {
                        "Base":  "Layer Movement",
-                       "Special":  "Go to Base",
+                       "Special":  "–",
                        "Movement":  "↓",
                        "Magic":  "bt_3",
                        "Custom":  "↓"
@@ -914,7 +914,7 @@
         "activation":  false,
         "layers":  {
                        "Base":  "Layer Movement",
-                       "Special":  "Go to Base",
+                       "Special":  "–",
                        "Movement":  "↓",
                        "Magic":  "–",
                        "Custom":  "↓"
